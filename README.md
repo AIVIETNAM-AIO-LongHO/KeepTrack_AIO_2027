@@ -5,7 +5,7 @@ This repo stores coding assignments of the keeptrack session during AIO 2027.
 | Day | Date                        | Lesson name                                                                                                   |
 | --- | --------------------------- | ------------------------------------------------------------------------------------------------------------- |
 | 1   | Thursday, 24 December 2026 | [Review 01 - Advanced Variables, Numeric Types &amp; Expression Optimization](<DAY%201/Day_1_Review_01.ipynb>) |
-| 2   |                             |                                                                                                               |
+| 2   | Saturday, 26 December 2026   | [Review 02 - Built-in and User-defined Functions](<DAY%202/Day2_Review2_Built-inAndUser-definedFunctions.ipynb>) |
 | 3   |                             |                                                                                                               |
 | 4   |                             |                                                                                                               |
 | 5   |                             |                                                                                                               |
